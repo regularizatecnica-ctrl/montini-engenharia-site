@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Liberação explícita para rastreadores de Inteligência Artificial (AIO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://montiniengenharia.com.br
